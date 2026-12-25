@@ -1,44 +1,44 @@
 {
-  "last_run": "2026-12-24T20:24:50.065505+00:00",
+  "last_run": "2026-12-25T20:21:34.686290+00:00",
   "scrapers": {
     "public_surplus": {
       "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "last_checked": "2026-12-24T20:23:15.735076+00:00",
+      "last_checked": "2026-12-25T20:19:58.074708+00:00",
       "changes_found": 0
     },
     "aisd_press": {
       "hash": "d4590bb3952ba182dc17d7849ce365fbc8f187df24752e8576ec3ea092b6ef9a",
-      "last_checked": "2026-12-24T20:23:15.933972+00:00",
+      "last_checked": "2026-12-25T20:19:58.373997+00:00",
       "changes_found": 0
     },
     "aisd_facilities": {
       "hash": "8252bd23b724fcbe87290a272880a482fa81b0a3eaf834f5807ea50bcd7d724d",
-      "last_checked": "2026-12-24T20:23:17.456670+00:00",
+      "last_checked": "2026-12-25T20:20:00.394968+00:00",
       "changes_found": 0
     },
     "aisd_community": {
       "hash": "2b009c4fc6038caec9b83f2a03356cd65a9c7470a1beff066d3ec6a992044ad4",
-      "last_checked": "2026-12-24T20:23:19.041887+00:00",
+      "last_checked": "2026-12-25T20:20:03.026903+00:00",
       "changes_found": 0
     },
     "boarddocs": {
       "hash": "ERROR",
-      "last_checked": "2026-12-24T20:23:19.220969+00:00",
+      "last_checked": "2026-12-25T20:20:03.191691+00:00",
       "changes_found": 0
     },
     "loopnet": {
       "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "last_checked": "2026-12-24T20:23:52.248164+00:00",
+      "last_checked": "2026-12-25T20:20:36.488067+00:00",
       "changes_found": 0
     },
     "crexi": {
       "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "last_checked": "2026-12-24T20:24:24.893396+00:00",
+      "last_checked": "2026-12-25T20:21:09.280949+00:00",
       "changes_found": 0
     },
     "tcad": {
       "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "last_checked": "2026-12-24T20:24:50.065480+00:00",
+      "last_checked": "2026-12-25T20:21:34.686264+00:00",
       "changes_found": 0
     }
   }
